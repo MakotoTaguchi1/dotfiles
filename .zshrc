@@ -31,13 +31,12 @@ complete -o default -F __start_kubectl k
 ## krew
 export PATH="${KREW_ROOT:-$HOME/.krew}/bin:$PATH"
 
-# proto
-export PROTO_HOME="$HOME/.proto"
-export PATH="$PROTO_HOME/shims:$PROTO_HOME/bin:$PATH"
-
-# npm
-export PATH=~/.proto/tools/node/18.20.3/bin:$PATH
+# ruby
+export PATH="/opt/homebrew/opt/ruby/bin:$PATH"
 
 # godoc
 export GOPATH=$(go env GOPATH)
 export PATH=$PATH:$GOPATH/bin
+
+# volta
+export PATH="$HOME/.volta/bin:$PATH"
