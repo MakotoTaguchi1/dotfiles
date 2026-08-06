@@ -1,0 +1,8 @@
+[user]
+	name = MakotoTaguchi1
+	email = makoo.t17@gmail.com
+[alias]
+	co = checkout
+	br = branch
+	st = status
+	cm = commit
