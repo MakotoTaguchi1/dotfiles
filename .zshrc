@@ -40,3 +40,14 @@ export PATH=$PATH:$GOPATH/bin
 
 # volta
 export PATH="$HOME/.volta/bin:$PATH"
+
+# mise（プロジェクト単位のツールバージョン管理。volta より後に置いて PATH 優先度を勝たせる）
+eval "$(mise activate zsh)"
+
+# Android
+export ANDROID_HOME="$HOME/Library/Android/sdk"
+export PATH="$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
+
+# TLS（eMudhra 中間CA問題 2026-10 の暫定策。/usr/bin/curl 等に更新済みの Homebrew CA で検証させる）
+# Homebrew の ca-certificates を最新に保つ前提
+export SSL_CERT_FILE=/opt/homebrew/etc/ca-certificates/cert.pem

@@ -20,3 +20,16 @@ $ git clone https://github.com/zsh-users/zsh-autosuggestions /tmp/zsh-autosugges
 $ cp /tmp/zsh-autosuggestions/zsh-autosuggestions.zsh ~/.zsh/zsh-autosuggestions
 ```
 
+アプリ（`Brewfile`）
+
+```bash
+$ brew bundle --file ~/code/dotfiles/Brewfile
+```
+
+VS Code と Karabiner-Elements（アプリが設定ファイルを書き換えるため、リンクではなくコピーする）
+
+```bash
+$ cp ~/code/dotfiles/vscode/settings.json ~/Library/Application\ Support/Code/User/settings.json
+$ mkdir -p ~/.config/karabiner
+$ cp ~/code/dotfiles/.config/karabiner/karabiner.json ~/.config/karabiner/karabiner.json
+```

@@ -6,3 +6,5 @@
 	br = branch
 	st = status
 	cm = commit
+[http]
+	sslCAInfo = /opt/homebrew/etc/ca-certificates/cert.pem
